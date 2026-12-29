@@ -1,0 +1,42 @@
+#toDoList{
+    display: none;
+}
+#toDoList.show{
+    display: block;
+}
+#label1{
+    display: none;
+}
+#label1.show{
+    display: block;
+}
+#taskAdd{
+    display: none;
+}
+#taskAdd.show{
+    display:block;
+}
+.actuallyAdd{
+    display: none;
+}
+.actuallyAdd.show{
+    display: block;
+}
+#label2{
+    display: none;
+}
+#label2.show{
+    display: block;
+}
+#taskRem{
+    display: none;
+}
+#taskRem.show{
+    display:block;
+}
+.actuallyRemove{
+    display: none;
+}
+.actuallyRemove.show{
+    display: block;
+}
